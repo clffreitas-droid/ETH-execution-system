@@ -1,5 +1,5 @@
 This repository contains:
-A python code for ETH signal model creation.
+A python code for ETH signal model creation, SWIGLU model. A new alternative model is available using Transformer neural network, still needs to be tested.
 A Python code for backtest
 A base for an execution system that can simulate trading alive using websocket.
 Just added the execution system that was tested for 4927 minutes, working just fine and generating a return over 7.5% in the period with 22 trades.
