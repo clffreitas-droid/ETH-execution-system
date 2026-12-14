@@ -6,4 +6,5 @@ Just added the execution system that was tested for 4927 minutes, working just f
 Data base for minute data on ETH for the system to run and backtest
 An optimized deep learning model.
 A scale model to transform data without future contamination.
+I included a paper explaining all the reasoning of the model creation, named paying attention in the right features is all that you need.
 Important to mention that this is still a working in progress. All the comments and documentations are far from ideal, and there are still many features to be tested and new ideas to be analysed. 
