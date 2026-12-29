@@ -7,4 +7,6 @@ Data base for minute data on ETH for the system to run and backtest
 An optimized deep learning model.
 A scale model to transform data without future contamination.
 I included a paper explaining all the reasoning of the model creation, named paying attention in the right features is all that you need.
-Important to mention that this is still a working in progress. All the comments and documentations are far from ideal, and there are still many features to be tested and new ideas to be analysed. 
+Important to mention that this is still a working in progress. 
+I also included a new paper with a discussion on the target function creation. how it is important to use zscore in the target function, how the zscore increases Validation metrics, even though the new metrics cannot be compared to traditional metrics.
+All the comments and documentations are far from ideal, and there are still many features to be tested and new ideas to be analysed. 
